@@ -290,7 +290,7 @@ window.SITE = {
   /* ── BANNER : 다른 분들 배너 (누르면 그분 링크로 이동) ──
      [이름, 주소, 배너 이미지(없으면 "")]  — 배너 이미지는 정사각형으로, images/banners/ 폴더에 넣으세요. */
   banners: [
-    ["배너 이름 1", "https://lovesomedear.carrd.co/", "images/banners/dearlove.jfif"],
+    ["lovesomedear", "https://lovesomedear.carrd.co/", "images/banners/dearlove.jfif"],
     ["Love my keyboard!", "https://luvinfo.me/space", "images/banners/lovemykeyboard.png"],
     ["Night Flight", "https://palely.me/@starl1t/#home", "images/banners/night-flight.png"],
     ["teddy bear", "https://luvlog.me/nlios", "images/banners/teddybear.png"],
