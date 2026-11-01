@@ -133,7 +133,7 @@ window.SITE = {
     blocks: [
       { title: "Must read", ko: "필독 · 겹드림", style: "must", items: [
         "극온리입니다. 겹치는 드림(겹드)을 보는 것을 많이 힘들어합니다.",
-        "겹드는 보이는 대로 **전부** 블락합니다. 겹드분께 유감이 있어서가 아니라, 보는 것만으로도 큰 데미지를 받기 때문입니다... 미숙한 행위임을 인지하고 있습니다",
+        "겹드는 보이는 대로 **전부** 블락합니다. 겹드분께 유감이 있어서가 아니라, 보는 것만으로도 큰 데미지를 받기 때문입니다...",
         "겹드를 팔로우하고 계신다면 팔로우를 재고해 주세요.",
         "다이브 드림 후발주자나 자연발생이 생기면, 그분과 저 중 한쪽을 반드시 정리해 주세요.",
         "겹드림을 **한 타임라인에 함께 두지 말아 주세요.**",
@@ -290,7 +290,7 @@ window.SITE = {
   /* ── BANNER : 다른 분들 배너 (누르면 그분 링크로 이동) ──
      [이름, 주소, 배너 이미지(없으면 "")]  — 배너 이미지는 정사각형으로, images/banners/ 폴더에 넣으세요. */
   banners: [
-    ["배너 이름 1", "https://example.com/", ""],
+    ["배너 이름 1", "https://lovesomedear.carrd.co/", "images/banners/dearlove.jfif"],
     ["Love my keyboard!", "https://luvinfo.me/space", "images/banners/lovemykeyboard.png"],
     ["Night Flight", "https://palely.me/@starl1t/#home", "images/banners/night-flight.png"],
     ["teddy bear", "https://luvlog.me/nlios", "images/banners/teddybear.png"],
