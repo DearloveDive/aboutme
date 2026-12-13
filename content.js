@@ -268,7 +268,7 @@ window.SITE = {
      [이름, 주소, 배너 이미지(없으면 "")]  — 배너 이미지는 정사각형으로, images/banners/ 폴더에 넣으세요. */
   banners: [
     ["lovesomedear", "https://lovesomedear.carrd.co/", "images/banners/lovesomedear.jfif"],
-    ["兄弟， 爱.", "https://brother-hood.carrd.co/", "images/banners/twilitin.jfif"],
+    ["兄弟， 爱.", "https://brother-hood.carrd.co/", "images/banners/twilit.jfif"],
   ],
 
   /* ── LINK : 나의 다른 링크들 ─────────────────────────
